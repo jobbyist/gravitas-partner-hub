@@ -8,6 +8,7 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -20,9 +21,7 @@ function NotFoundComponent() {
           Gravitas Partners
         </p>
         <h1 className="mt-4 font-display text-7xl font-light text-foreground">404</h1>
-        <h2 className="mt-2 font-display text-xl font-medium text-foreground">
-          Page not found
-        </h2>
+        <h2 className="mt-2 font-display text-xl font-medium text-foreground">Page not found</h2>
         <p className="mt-3 text-sm text-muted-foreground">
           The page you're looking for doesn't exist or has been moved.
         </p>
@@ -99,11 +98,28 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Gravitas Partner Hub — Institutional Partner Ecosystem" },
-      { name: "description", content: "A discreet, secure gateway into the Gravitas Industries partner network." },
-      { property: "og:description", content: "A discreet, secure gateway into the Gravitas Industries partner network." },
-      { name: "twitter:description", content: "A discreet, secure gateway into the Gravitas Industries partner network." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/56347659-af1d-459c-ad5e-08c4dd27bf0c" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/56347659-af1d-459c-ad5e-08c4dd27bf0c" },
+      {
+        name: "description",
+        content: "A discreet, secure gateway into the Gravitas Industries partner network.",
+      },
+      {
+        property: "og:description",
+        content: "A discreet, secure gateway into the Gravitas Industries partner network.",
+      },
+      {
+        name: "twitter:description",
+        content: "A discreet, secure gateway into the Gravitas Industries partner network.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/56347659-af1d-459c-ad5e-08c4dd27bf0c",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/56347659-af1d-459c-ad5e-08c4dd27bf0c",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -125,6 +141,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <Analytics />
       </body>
     </html>
   );

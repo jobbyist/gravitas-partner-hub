@@ -14,10 +14,7 @@ import logoWhite from "@/assets/gravitas-logo-white.svg";
 
 export const Route = createFileRoute("/_authenticated/dashboard")({
   head: () => ({
-    meta: [
-      { title: "Partner Dashboard — Gravitas" },
-      { name: "robots", content: "noindex" },
-    ],
+    meta: [{ title: "Partner Dashboard — Gravitas" }, { name: "robots", content: "noindex" }],
   }),
   component: DashboardPage,
 });
@@ -65,12 +62,10 @@ function DashboardPage() {
             <p className="text-[11px] font-semibold uppercase tracking-[0.32em] text-primary/90">
               Welcome back
             </p>
-            <h1 className="mt-3 font-display text-3xl font-light md:text-5xl">
-              {user.email}
-            </h1>
+            <h1 className="mt-3 font-display text-3xl font-light md:text-5xl">{user.email}</h1>
             <p className="mt-3 text-sm text-muted-foreground">
-              Application status and equity documentation will appear here once your
-              record is provisioned.
+              Application status and equity documentation will appear here once your record is
+              provisioned.
             </p>
           </div>
           <div className="inline-flex items-center gap-2 self-start rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.28em] text-gold">

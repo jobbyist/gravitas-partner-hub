@@ -77,10 +77,7 @@ export function EcosystemCard({
             featured ? "h-14 w-14" : "h-12 w-12"
           }`}
         >
-          <Icon
-            className={`text-primary ${featured ? "h-7 w-7" : "h-6 w-6"}`}
-            strokeWidth={1.5}
-          />
+          <Icon className={`text-primary ${featured ? "h-7 w-7" : "h-6 w-6"}`} strokeWidth={1.5} />
         </div>
         {badge && <Badge variant={badge} />}
       </div>

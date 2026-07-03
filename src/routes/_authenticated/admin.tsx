@@ -4,10 +4,7 @@ import logoWhite from "@/assets/gravitas-logo-white.svg";
 
 export const Route = createFileRoute("/_authenticated/admin")({
   head: () => ({
-    meta: [
-      { title: "Admin — Gravitas" },
-      { name: "robots", content: "noindex" },
-    ],
+    meta: [{ title: "Admin — Gravitas" }, { name: "robots", content: "noindex" }],
   }),
   component: AdminPage,
 });
@@ -31,9 +28,9 @@ function AdminPage() {
           Administrator access required
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
-          Application review, document release, announcements and audit tooling will
-          appear here once your administrator role is granted. All destructive actions
-          require explicit confirmation and are recorded in the immutable audit trail.
+          Application review, document release, announcements and audit tooling will appear here
+          once your administrator role is granted. All destructive actions require explicit
+          confirmation and are recorded in the immutable audit trail.
         </p>
       </div>
     </div>

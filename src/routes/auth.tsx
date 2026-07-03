@@ -69,9 +69,7 @@ function AuthPage() {
         <div className="mt-10 rounded-2xl border border-border bg-card-gradient p-8 shadow-elegant md:p-10">
           <div className="flex items-center gap-2 text-primary">
             <ShieldCheck className="h-4 w-4" strokeWidth={1.5} />
-            <p className="text-[11px] font-semibold uppercase tracking-[0.28em]">
-              Partner access
-            </p>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.28em]">Partner access</p>
           </div>
           <h1 className="mt-3 font-display text-2xl font-light text-foreground md:text-3xl">
             {mode === "signin" ? "Sign in to your portal" : "Activate your account"}
