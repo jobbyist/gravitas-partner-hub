@@ -44,8 +44,10 @@ function HomePage() {
               </p>
               <h1 className="mt-6 font-display text-4xl font-light leading-[1.05] text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
                 Institutional partnerships,{" "}
-                <span className="text-gradient-primary italic">crafted</span> for the
-                long term.
+                <span className="text-gradient-primary italic inline-block pr-[0.15em]">
+                  crafted
+                </span>{" "}
+                for the long&nbsp;term.
               </h1>
               <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
                 A discreet, secure gateway into the Gravitas Industries partner network.
