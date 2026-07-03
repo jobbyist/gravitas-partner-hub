@@ -35,9 +35,8 @@ function AffiliatesPage() {
             Gravitas Affiliate Programme
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            A structured referral programme with audited attribution and transparent
-            revenue participation. Detailed enrolment terms and application flow
-            coming next.
+            A structured referral programme with audited attribution and transparent revenue
+            participation. Detailed enrolment terms and application flow coming next.
           </p>
         </div>
       </section>

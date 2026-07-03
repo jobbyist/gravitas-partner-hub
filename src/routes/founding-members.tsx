@@ -53,9 +53,9 @@ function FoundingMembersPage() {
             The Founding Members Programme
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            A discreet cohort of principal partners taking equity participation in
-            Gravitas Industries alongside the founding team. Each application is
-            reviewed manually, typically within three business days.
+            A discreet cohort of principal partners taking equity participation in Gravitas
+            Industries alongside the founding team. Each application is reviewed manually, typically
+            within three business days.
           </p>
         </div>
       </section>
@@ -74,11 +74,10 @@ function FoundingMembersPage() {
             Submit your application
           </h2>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground md:text-base">
-            The existing Founding Members application form (secured via CustomJS
-            Headless Forms) will be embedded here. On submission, a signed Application
-            Package PDF is generated, your record is synchronised to our CRM and, on
-            manual approval, you'll be invited to activate your Founding Members
-            dashboard account.
+            The existing Founding Members application form (secured via CustomJS Headless Forms)
+            will be embedded here. On submission, a signed Application Package PDF is generated,
+            your record is synchronised to our CRM and, on manual approval, you'll be invited to
+            activate your Founding Members dashboard account.
           </p>
 
           <div className="mt-10 grid gap-4 rounded-xl border border-dashed border-border-strong bg-surface/60 p-6 md:p-8">
@@ -86,8 +85,8 @@ function FoundingMembersPage() {
               Application form embed
             </p>
             <p className="text-sm text-muted-foreground">
-              Awaiting the CustomJS API key and form ID to complete the embed and
-              wire it to the application pipeline.
+              Awaiting the CustomJS API key and form ID to complete the embed and wire it to the
+              application pipeline.
             </p>
           </div>
         </div>
@@ -95,9 +94,9 @@ function FoundingMembersPage() {
         <div className="mt-8 flex items-start gap-4 rounded-2xl border border-border bg-surface/50 p-6 md:p-8">
           <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-primary" strokeWidth={1.5} />
           <p className="text-sm leading-relaxed text-muted-foreground">
-            All submissions are treated in strict confidence and governed by the
-            Founding Members Charter &amp; Equity Governance Protocol. Retain your
-            application reference number for future correspondence.
+            All submissions are treated in strict confidence and governed by the Founding Members
+            Charter &amp; Equity Governance Protocol. Retain your application reference number for
+            future correspondence.
           </p>
         </div>
       </section>

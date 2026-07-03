@@ -40,9 +40,9 @@ function WhiteLabelPage() {
             Gravitas White Label Programme
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            A managed, brand-configurable deployment of the Gravitas infrastructure for
-            licensed institutional operators. Registration of interest and enrolment
-            criteria will open shortly.
+            A managed, brand-configurable deployment of the Gravitas infrastructure for licensed
+            institutional operators. Registration of interest and enrolment criteria will open
+            shortly.
           </p>
         </div>
       </section>

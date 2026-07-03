@@ -50,9 +50,9 @@ function HomePage() {
                 for the long&nbsp;term.
               </h1>
               <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-                A discreet, secure gateway into the Gravitas Industries partner network.
-                Access programmes, review documentation, manage equity participation and
-                collaborate with our team from one refined portal.
+                A discreet, secure gateway into the Gravitas Industries partner network. Access
+                programmes, review documentation, manage equity participation and collaborate with
+                our team from one refined portal.
               </p>
               <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
                 <a
@@ -82,8 +82,8 @@ function HomePage() {
               Five destinations. One institutional standard.
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-              Select the destination relevant to your partnership. Each surface enforces
-              its own governance, security and access permissions.
+              Select the destination relevant to your partnership. Each surface enforces its own
+              governance, security and access permissions.
             </p>
           </div>
 
@@ -178,12 +178,8 @@ function HomePage() {
                   <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-border-strong bg-surface-elevated">
                     <Icon className="h-5 w-5 text-primary" strokeWidth={1.5} />
                   </div>
-                  <h3 className="mt-6 font-display text-lg font-medium text-foreground">
-                    {title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                    {body}
-                  </p>
+                  <h3 className="mt-6 font-display text-lg font-medium text-foreground">{title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{body}</p>
                 </div>
               ))}
             </div>
@@ -196,9 +192,7 @@ function HomePage() {
             <p className="tracking-wide">
               © {new Date().getFullYear()} Gravitas Industries. All rights reserved.
             </p>
-            <p className="font-display uppercase tracking-[0.32em]">
-              partners.gravitas.uno
-            </p>
+            <p className="font-display uppercase tracking-[0.32em]">partners.gravitas.uno</p>
           </div>
         </footer>
       </div>
