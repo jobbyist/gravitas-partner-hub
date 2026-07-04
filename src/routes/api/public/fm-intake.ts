@@ -70,7 +70,7 @@ export const Route = createFileRoute("/api/public/fm-intake")({
             phone: parsed.phone ?? null,
             country: parsed.country ?? null,
             investment_tier: parsed.investment_tier ?? null,
-            raw_submission: parsed.raw ?? {},
+            raw_submission: (parsed.raw ?? {}) as never,
             status: "submitted",
           })
           .select("id, reference_number")

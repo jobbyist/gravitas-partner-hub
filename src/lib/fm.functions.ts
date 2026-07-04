@@ -78,7 +78,7 @@ export const listApplications = createServerFn({ method: "GET" })
       .select("id, reference_number, full_name, email, status, payment_status, created_at, reviewed_at")
       .order("created_at", { ascending: false })
       .limit(200);
-    if (data.status) q = q.eq("status", data.status);
+    if (data.status) q = q.eq("status", data.status as "submitted" | "under_review" | "approved" | "declined" | "revoked");
     const { data: rows, error } = await q;
     if (error) throw error;
     return rows ?? [];
