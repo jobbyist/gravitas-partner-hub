@@ -82,7 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Gravitas Partner Hub — Institutional Partner Ecosystem" },
+      { title: "Gravitas Partner Hub — The AI-First Venture Ecosystem" },
       {
         name: "description",
         content:
@@ -90,7 +90,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "Gravitas Industries" },
       { name: "theme-color", content: "#0F172A" },
-      { property: "og:title", content: "Gravitas Partner Hub — Institutional Partner Ecosystem" },
+      { property: "og:title", content: "Gravitas Partner Hub — The AI-First Venture Ecosystem" },
       {
         property: "og:description",
         content:
@@ -98,10 +98,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Gravitas Partner Hub — Institutional Partner Ecosystem" },
-      { name: "description", content: "A discreet, secure gateway into the Gravitas Industries partner network." },
-      { property: "og:description", content: "A discreet, secure gateway into the Gravitas Industries partner network." },
-      { name: "twitter:description", content: "A discreet, secure gateway into the Gravitas Industries partner network." },
+      { name: "twitter:title", content: "Gravitas Partner Hub — The AI-First Venture Ecosystem" },
+      { name: "description", content: "Secure launchpad for the Gravitas Partner Ecosystem: Founding Members, Affiliate Program, White Label Program and more." },
+      { property: "og:description", content: "Secure launchpad for the Gravitas Partner Ecosystem: Founding Members, Affiliate Program, White Label Program and more." },
+      { name: "twitter:description", content: "Secure launchpad for the Gravitas Partner Ecosystem: Founding Members, Affiliate Program, White Label Program and more." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/56347659-af1d-459c-ad5e-08c4dd27bf0c" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/56347659-af1d-459c-ad5e-08c4dd27bf0c" },
     ],
