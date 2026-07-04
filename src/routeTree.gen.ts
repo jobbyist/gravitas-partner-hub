@@ -11,12 +11,16 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as WhiteLabelRouteImport } from './routes/white-label'
 import { Route as FoundingMembersRouteImport } from './routes/founding-members'
+import { Route as FmSuccessRouteImport } from './routes/fm-success'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as AffiliatesRouteImport } from './routes/affiliates'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
+import { Route as ApiPublicPaypalWebhookRouteImport } from './routes/api/public/paypal-webhook'
+import { Route as ApiPublicFmIntakeRouteImport } from './routes/api/public/fm-intake'
+import { Route as ApiPublicBootstrapAdminRouteImport } from './routes/api/public/bootstrap-admin'
 
 const WhiteLabelRoute = WhiteLabelRouteImport.update({
   id: '/white-label',
@@ -26,6 +30,11 @@ const WhiteLabelRoute = WhiteLabelRouteImport.update({
 const FoundingMembersRoute = FoundingMembersRouteImport.update({
   id: '/founding-members',
   path: '/founding-members',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FmSuccessRoute = FmSuccessRouteImport.update({
+  id: '/fm-success',
+  path: '/fm-success',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthRoute = AuthRouteImport.update({
@@ -57,24 +66,47 @@ const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const ApiPublicPaypalWebhookRoute = ApiPublicPaypalWebhookRouteImport.update({
+  id: '/api/public/paypal-webhook',
+  path: '/api/public/paypal-webhook',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicFmIntakeRoute = ApiPublicFmIntakeRouteImport.update({
+  id: '/api/public/fm-intake',
+  path: '/api/public/fm-intake',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicBootstrapAdminRoute = ApiPublicBootstrapAdminRouteImport.update({
+  id: '/api/public/bootstrap-admin',
+  path: '/api/public/bootstrap-admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/affiliates': typeof AffiliatesRoute
   '/auth': typeof AuthRoute
+  '/fm-success': typeof FmSuccessRoute
   '/founding-members': typeof FoundingMembersRoute
   '/white-label': typeof WhiteLabelRoute
   '/admin': typeof AuthenticatedAdminRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
+  '/api/public/bootstrap-admin': typeof ApiPublicBootstrapAdminRoute
+  '/api/public/fm-intake': typeof ApiPublicFmIntakeRoute
+  '/api/public/paypal-webhook': typeof ApiPublicPaypalWebhookRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/affiliates': typeof AffiliatesRoute
   '/auth': typeof AuthRoute
+  '/fm-success': typeof FmSuccessRoute
   '/founding-members': typeof FoundingMembersRoute
   '/white-label': typeof WhiteLabelRoute
   '/admin': typeof AuthenticatedAdminRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
+  '/api/public/bootstrap-admin': typeof ApiPublicBootstrapAdminRoute
+  '/api/public/fm-intake': typeof ApiPublicFmIntakeRoute
+  '/api/public/paypal-webhook': typeof ApiPublicPaypalWebhookRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -82,10 +114,14 @@ export interface FileRoutesById {
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/affiliates': typeof AffiliatesRoute
   '/auth': typeof AuthRoute
+  '/fm-success': typeof FmSuccessRoute
   '/founding-members': typeof FoundingMembersRoute
   '/white-label': typeof WhiteLabelRoute
   '/_authenticated/admin': typeof AuthenticatedAdminRoute
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
+  '/api/public/bootstrap-admin': typeof ApiPublicBootstrapAdminRoute
+  '/api/public/fm-intake': typeof ApiPublicFmIntakeRoute
+  '/api/public/paypal-webhook': typeof ApiPublicPaypalWebhookRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -93,29 +129,41 @@ export interface FileRouteTypes {
     | '/'
     | '/affiliates'
     | '/auth'
+    | '/fm-success'
     | '/founding-members'
     | '/white-label'
     | '/admin'
     | '/dashboard'
+    | '/api/public/bootstrap-admin'
+    | '/api/public/fm-intake'
+    | '/api/public/paypal-webhook'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/affiliates'
     | '/auth'
+    | '/fm-success'
     | '/founding-members'
     | '/white-label'
     | '/admin'
     | '/dashboard'
+    | '/api/public/bootstrap-admin'
+    | '/api/public/fm-intake'
+    | '/api/public/paypal-webhook'
   id:
     | '__root__'
     | '/'
     | '/_authenticated'
     | '/affiliates'
     | '/auth'
+    | '/fm-success'
     | '/founding-members'
     | '/white-label'
     | '/_authenticated/admin'
     | '/_authenticated/dashboard'
+    | '/api/public/bootstrap-admin'
+    | '/api/public/fm-intake'
+    | '/api/public/paypal-webhook'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -123,8 +171,12 @@ export interface RootRouteChildren {
   AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   AffiliatesRoute: typeof AffiliatesRoute
   AuthRoute: typeof AuthRoute
+  FmSuccessRoute: typeof FmSuccessRoute
   FoundingMembersRoute: typeof FoundingMembersRoute
   WhiteLabelRoute: typeof WhiteLabelRoute
+  ApiPublicBootstrapAdminRoute: typeof ApiPublicBootstrapAdminRoute
+  ApiPublicFmIntakeRoute: typeof ApiPublicFmIntakeRoute
+  ApiPublicPaypalWebhookRoute: typeof ApiPublicPaypalWebhookRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -141,6 +193,13 @@ declare module '@tanstack/react-router' {
       path: '/founding-members'
       fullPath: '/founding-members'
       preLoaderRoute: typeof FoundingMembersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fm-success': {
+      id: '/fm-success'
+      path: '/fm-success'
+      fullPath: '/fm-success'
+      preLoaderRoute: typeof FmSuccessRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/auth': {
@@ -185,6 +244,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedAdminRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/api/public/paypal-webhook': {
+      id: '/api/public/paypal-webhook'
+      path: '/api/public/paypal-webhook'
+      fullPath: '/api/public/paypal-webhook'
+      preLoaderRoute: typeof ApiPublicPaypalWebhookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/fm-intake': {
+      id: '/api/public/fm-intake'
+      path: '/api/public/fm-intake'
+      fullPath: '/api/public/fm-intake'
+      preLoaderRoute: typeof ApiPublicFmIntakeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/bootstrap-admin': {
+      id: '/api/public/bootstrap-admin'
+      path: '/api/public/bootstrap-admin'
+      fullPath: '/api/public/bootstrap-admin'
+      preLoaderRoute: typeof ApiPublicBootstrapAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -206,19 +286,13 @@ const rootRouteChildren: RootRouteChildren = {
   AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   AffiliatesRoute: AffiliatesRoute,
   AuthRoute: AuthRoute,
+  FmSuccessRoute: FmSuccessRoute,
   FoundingMembersRoute: FoundingMembersRoute,
   WhiteLabelRoute: WhiteLabelRoute,
+  ApiPublicBootstrapAdminRoute: ApiPublicBootstrapAdminRoute,
+  ApiPublicFmIntakeRoute: ApiPublicFmIntakeRoute,
+  ApiPublicPaypalWebhookRoute: ApiPublicPaypalWebhookRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}
